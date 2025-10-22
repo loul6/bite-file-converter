@@ -1,0 +1,5 @@
+{
+  "name": "Bite File Converter",
+  "description": "Un conversor de archivos accesible diseñado para personas con discapacidad visual, con guía de voz y navegación sencilla por teclado.",
+  "requestFramePermissions": []
+}

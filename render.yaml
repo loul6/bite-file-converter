@@ -1,0 +1,18 @@
+# Este archivo define la infraestructura de tu aplicación en Render.
+# Debes colocarlo en la raíz de tu repositorio.
+
+services:
+  # Define un servicio de tipo "static site" (Sitio Estático)
+  - type: static
+    # Nombre único para tu servicio en Render
+    name: bite-converter-app
+    # Conexión al repositorio (Render lo usa para hacer el link)
+    repo: https://github.com/tu-usuario/tu-repo-de-bite # CAMBIA ESTO
+    # La rama a desplegar
+    branch: main
+    # El comando que Vite usará para construir el sitio de producción
+    buildCommand: npm install && npm run build
+    # La carpeta que contiene los archivos finales para la web
+    publish: dist
+    # Las regiones donde se puede desplegar (opcional)
+    # region: oregon # Opcional: puedes elegir la región más cercana
